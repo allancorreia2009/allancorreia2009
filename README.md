@@ -1,86 +1,105 @@
 
 <div align="center">
 
-<p align="center">
+<p>
   <img src="./titulo-red.svg" width="65%" alt="Allan Correia"/>
 </p>
 
-<p align="center">
-  <sub>DESENVOLVIMENTO DE SOFTWARE • AUTOMAÇÃO INDUSTRIAL</sub>
-</p>
+<sub>DESENVOLVIMENTO DE SOFTWARE • AUTOMAÇÃO INDUSTRIAL</sub>
 
 <hr>
 
-<h3 align="center">Sobre mim</h3>
+<h3>Sobre mim</h3>
 
-<p align="center">
+<p>
 Atuação em tecnologias voltadas à Indústria 4.0, sistemas MES, automação industrial e integração entre sistemas e processos produtivos. Foco em digitalização, conectividade e eficiência operacional.
 </p>
 
 <hr>
 
-<h3 align="center">Tecnologias</h3>
+<h3>Tecnologias</h3>
 
-<table align="center">
-  <tr>
-    <td align="left">
-      <sub><strong>LINGUAGENS</strong></sub>
-    </td>
-    <td align="left">
-      <img src="https://img.shields.io/badge/JAVASCRIPT-161b22?style=flat-square&logo=javascript&logoColor=F05252" alt="JavaScript"/>
-      <img src="https://img.shields.io/badge/TYPESCRIPT-161b22?style=flat-square&logo=typescript&logoColor=F05252" alt="TypeScript"/>
-      <img src="https://img.shields.io/badge/HTML5-161b22?style=flat-square&logo=html5&logoColor=F05252" alt="HTML5"/>
-      <img src="https://img.shields.io/badge/CSS3-161b22?style=flat-square&logo=css&logoColor=F05252" alt="CSS3"/>
-      <img src="https://img.shields.io/badge/PYTHON-161b22?style=flat-square&logo=python&logoColor=F05252" alt="Python"/>
-      <img src="https://img.shields.io/badge/LUA-161b22?style=flat-square&logo=lua&logoColor=F05252" alt="Lua"/>
-    </td>
-  </tr>
+<table align="center" width="100%">
 
-  <tr>
-    <td align="left">
-      <sub><strong>AUTOMAÇÃO</strong></sub>
-    </td>
-    <td align="left">
-      <img src="https://img.shields.io/badge/SIEMENS-161b22?style=flat-square&logo=siemens&logoColor=F05252" alt="Siemens"/>
-      <img src="https://img.shields.io/badge/MODBUS-161b22?style=flat-square" alt="Modbus"/>
-      <img src="https://img.shields.io/badge/3D_PRINTER-161b22?style=flat-square&logo=bambulab&logoColor=F05252" alt="3D Printer"/>
-    </td>
-  </tr>
+<tr>
+<td width="25%" align="center" valign="middle">
+<strong>LINGUAGENS</strong>
+</td>
 
-  <tr>
-    <td align="left">
-      <sub><strong>FERRAMENTAS</strong></sub>
-    </td>
-    <td align="left">
-      <img src="https://img.shields.io/badge/GIT-161b22?style=flat-square&logo=git&logoColor=F05252" alt="Git"/>
-      <img src="https://img.shields.io/badge/GITHUB-161b22?style=flat-square&logo=github&logoColor=F05252" alt="GitHub"/>
-      <img src="https://img.shields.io/badge/VS_CODE-161b22?style=flat-square" alt="VS Code"/>
-    </td>
-  </tr>
+<td width="75%" align="center" valign="middle">
 
-  <tr>
-    <td align="left">
-      <sub><strong>BACK-END E DADOS</strong></sub>
-    </td>
-    <td align="left">
-      <img src="https://img.shields.io/badge/NODE.JS-161b22?style=flat-square&logo=nodedotjs&logoColor=F05252" alt="Node.js"/>
-      <img src="https://img.shields.io/badge/SQL_SERVER-161b22?style=flat-square" alt="SQL Server"/>
-    </td>
-  </tr>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="40" height="40" title="JavaScript" alt="JavaScript"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="40" height="40" title="TypeScript" alt="TypeScript"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="40" height="40" title="HTML5" alt="HTML5"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="40" height="40" title="CSS3" alt="CSS3"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="40" height="40" title="Python" alt="Python"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/lua/lua-original.svg" width="40" height="40" title="Lua" alt="Lua"/>
+
+</td>
+</tr>
+
+<tr>
+<td align="center" valign="middle">
+<strong>AUTOMAÇÃO</strong>
+</td>
+
+<td align="center" valign="middle">
+
+<img src="https://cdn.simpleicons.org/siemens/009999" width="90" height="40" title="Siemens" alt="Siemens"/>
+&nbsp;&nbsp;
+<img src="https://img.shields.io/badge/MODBUS-161b22?style=flat-square" height="24" title="Modbus" alt="Modbus"/>
+&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/bambulab/00AE42" width="40" height="40" title="Impressão 3D" alt="3D Printer"/>
+
+</td>
+</tr>
+
+<tr>
+<td align="center" valign="middle">
+<strong>FERRAMENTAS</strong>
+</td>
+
+<td align="center" valign="middle">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="40" height="40" title="Git" alt="Git"/>
+&nbsp;&nbsp;
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/ffffff"/>
+  <img src="https://cdn.simpleicons.org/github/181717" width="40" height="40" title="GitHub" alt="GitHub"/>
+</picture>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="40" height="40" title="VS Code" alt="VS Code"/>
+
+</td>
+</tr>
+
+<tr>
+<td align="center" valign="middle">
+<strong>BACK-END E DADOS</strong>
+</td>
+
+<td align="center" valign="middle">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="40" height="40" title="Node.js" alt="Node.js"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="40" height="40" title="SQL Server" alt="SQL Server"/>
+
+</td>
+</tr>
+
 </table>
 
 <hr>
 
 <p align="center">
-  <a href="https://github.com/allancorreia2009">
-    <img src="https://img.shields.io/badge/GitHub-161b22?style=flat-square" width="76" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/allan-correia-8117a4331">
-    <img src="https://img.shields.io/badge/LinkedIn-161b22?style=flat-square" width="76" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:allancorreia02@gmail.com">
-    <img src="https://img.shields.io/badge/E--mail-161b22?style=flat-square" width="76" alt="E-mail"/>
-  </a>
+<a href="https://github.com/allancorreia2009"><img src="https://cdn.simpleicons.org/github/999999" width="25" height="25" alt="GitHub"/></a>&nbsp;&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/allan-correia-8117a4331"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="25" height="25" alt="LinkedIn"/></a>&nbsp;&nbsp;&nbsp;
+<a href="mailto:allancorreia02@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="25" height="25" alt="E-mail"/></a>
 </p>
 
 </div>
