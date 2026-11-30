@@ -1,0 +1,22 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="700" height="90"
+     viewBox="0 0 700 90">
+
+  <defs>
+    <linearGradient id="red">
+      <stop offset="0%" stop-color="#FF5757"/>
+      <stop offset="50%" stop-color="#EF4444"/>
+      <stop offset="100%" stop-color="#B91C1C"/>
+    </linearGradient>
+  </defs>
+
+  <text x="350" y="63"
+        text-anchor="middle"
+        font-family="Arial, sans-serif"
+        font-size="58"
+        font-weight="900"
+        letter-spacing="3"
+        fill="url(#red)">ALLAN CORREIA</text>
+
+</svg>
