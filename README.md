@@ -9,13 +9,17 @@
 
 <hr>
 
-<h3>Sobre mim</h3>
+<h3>SOBRE MIM</h3>
+
+<br>
 
 <p>
 Atuação em tecnologias voltadas à Indústria 4.0, sistemas MES, automação industrial e integração entre sistemas e processos produtivos. Foco em digitalização, conectividade e eficiência operacional.
 </p>
 
-<h3>Tecnologias</h3>
+<h3>TECNOLOGIAS</h3>
+
+<br>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=js,ts,html,css,py,lua,git,github,vscode&theme=dark" height="42" alt="Linguagens e ferramentas"/>
@@ -33,7 +37,9 @@ Atuação em tecnologias voltadas à Indústria 4.0, sistemas MES, automação i
 
 <hr>
 
-<h3>Contato</h3>
+<h3>CONTATO</h3>
+
+<br>
 
 <p align="center">
 <a href="https://github.com/allancorreia2009"><img src="https://cdn.simpleicons.org/github/999999" width="28" height="28" alt="GitHub"/></a>&nbsp;&nbsp;
