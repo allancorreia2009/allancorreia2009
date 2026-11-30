@@ -1,8 +1,9 @@
 
 <div align="center">
 
-<img src="./titulo.svg?v=3" width="65%" alt="Allan Correia"/>
-**Desenvolvimento de Software • Automação Industrial**
+  <img src="./titulo.svg?v=4" width="65%" alt="Allan Correia"/>
+
+  <p><strong>Desenvolvimento de Software • Automação Industrial</strong></p>
 
 </div>
 
@@ -22,7 +23,5 @@ Experiência em desenvolvimento de sistemas, integração de tecnologias e digit
 ---
 
 <div align="center">
-
-<sub>Software · Automação · Indústria 4.0</sub>
-
+  <sub>Software · Automação · Indústria 4.0</sub>
 </div>
