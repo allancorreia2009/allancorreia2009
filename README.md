@@ -1,7 +1,7 @@
 
 <div align="center">
 
-  <img src="./titulo.svg?v=4" width="65%" alt="Allan Correia"/>
+ <img src="./titulo-red.svg" width="65%" alt="Allan Correia"/>
 
   <p><strong>Desenvolvimento de Software • Automação Industrial</strong></p>
 
