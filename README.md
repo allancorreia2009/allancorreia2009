@@ -23,11 +23,10 @@ Atuação em tecnologias voltadas à Indústria 4.0, sistemas MES, automação i
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=js,ts,html,css,py,lua,git,github,vscode&theme=dark" height="42" alt="Linguagens e ferramentas"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="42" width="42" alt="SQL Server" title="SQL Server"/>
 </p>
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="38" alt="SQL Server" title="SQL Server"/>
-  &nbsp;
   <img src="https://img.shields.io/badge/SIEMENS-161b22?style=flat-square&logo=siemens&logoColor=009999" height="25" alt="Siemens"/>
   &nbsp;
   <img src="https://img.shields.io/badge/MODBUS-161b22?style=flat-square" height="25" alt="Modbus"/>
