@@ -4,8 +4,9 @@
      viewBox="0 0 700 90">
 
   <defs>
-    <linearGradient id="title" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FF6262"/>
+    <linearGradient id="red" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF5757"/>
+      <stop offset="50%" stop-color="#EF4444"/>
       <stop offset="100%" stop-color="#B91C1C"/>
     </linearGradient>
   </defs>
@@ -16,8 +17,6 @@
         font-size="58"
         font-weight="900"
         letter-spacing="3"
-        fill="url(#title)">
-    ALLAN CORREIA
-  </text>
+        fill="url(#red)">ALLAN CORREIA</text>
 
 </svg>
