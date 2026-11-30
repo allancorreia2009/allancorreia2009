@@ -1,11 +1,14 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080e19,100:16446a&height=220&section=header&text=Allan%20Correia&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Desenvolvimento%20de%20Software%20%7C%20Automa%C3%A7%C3%A3o%20Industrial&descSize=16&descAlignY=58"/>
+<img src="./titulo.svg" width="100%" alt="Allan Correia"/>
 
-### Conectando tecnologia à indústria.
+**Desenvolvimento de Software · Automação Industrial**
+
+Conectando tecnologia à indústria.
 
 </div>
+
 
 ## Sobre mim
 
