@@ -1,19 +1,66 @@
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 80">
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="800" height="220"
+     viewBox="0 0 800 220">
+
   <defs>
-    <linearGradient id="gradient">
-      <stop offset="0%" stop-color="#D69BDD"/>
-      <stop offset="100%" stop-color="#9673CB"/>
+
+    <linearGradient id="border"
+      x1="0%" y1="0%"
+      x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#FF7777"/>
+      <stop offset="100%" stop-color="#FF2222"/>
     </linearGradient>
+
+    <filter id="outerGlow"
+      x="-100%" y="-100%"
+      width="300%" height="300%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+
+    <filter id="innerGlow"
+      x="-100%" y="-100%"
+      width="300%" height="300%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+
   </defs>
 
-  <text x="300" y="55"
-        text-anchor="middle"
-        font-family="Arial, sans-serif"
-        font-size="45"
-        font-weight="900"
-        letter-spacing="3"
-        fill="url(#gradient)">
-    ALLAN CORREIA
-  </text>
+  <g font-family="Arial Rounded MT Bold, Arial, sans-serif"
+     font-size="150"
+     font-weight="900"
+     letter-spacing="4"
+     text-anchor="middle"
+     stroke-linejoin="round"
+     stroke-linecap="round">
+
+    <!-- Brilho vermelho externo -->
+    <text x="400" y="160"
+          fill="#FF0000"
+          stroke="#FF0000"
+          stroke-width="24"
+          filter="url(#outerGlow)">
+      ALLAN
+    </text>
+
+    <!-- Brilho vermelho concentrado -->
+    <text x="400" y="160"
+          fill="#FF3333"
+          stroke="#FF3333"
+          stroke-width="9"
+          filter="url(#innerGlow)">
+      ALLAN
+    </text>
+
+    <!-- Título principal -->
+    <text x="400" y="160"
+          fill="#0D1117"
+          stroke="url(#border)"
+          stroke-width="1.5">
+      ALLAN
+    </text>
+
+  </g>
+
 </svg>
